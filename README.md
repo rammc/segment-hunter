@@ -247,3 +247,7 @@ PROXY_KEY=...
 - Running is supported via best efforts and a pace curve (CR times instead
   of KOM watts). Gradient is not modeled for running, so hilly segments are
   overestimated.
+
+## Release notes
+
+See the [changelog](CHANGELOG.md).
